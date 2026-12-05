@@ -1,0 +1,746 @@
+{
+ "version": 1796512393,
+ "updated": "2026-12-05T23:13:13Z",
+ "films": [
+  {
+   "tmdb": 11,
+   "has3D": false
+  },
+  {
+   "tmdb": 12,
+   "has3D": true
+  },
+  {
+   "tmdb": 13,
+   "has3D": false
+  },
+  {
+   "tmdb": 22,
+   "has3D": false
+  },
+  {
+   "tmdb": 24,
+   "has3D": false
+  },
+  {
+   "tmdb": 38,
+   "has3D": false
+  },
+  {
+   "tmdb": 58,
+   "has3D": false
+  },
+  {
+   "tmdb": 77,
+   "has3D": false
+  },
+  {
+   "tmdb": 78,
+   "has3D": false
+  },
+  {
+   "tmdb": 98,
+   "has3D": false
+  },
+  {
+   "tmdb": 101,
+   "has3D": false
+  },
+  {
+   "tmdb": 105,
+   "has3D": false
+  },
+  {
+   "tmdb": 118,
+   "has3D": false
+  },
+  {
+   "tmdb": 120,
+   "has3D": false
+  },
+  {
+   "tmdb": 121,
+   "has3D": false
+  },
+  {
+   "tmdb": 122,
+   "has3D": false
+  },
+  {
+   "tmdb": 129,
+   "has3D": false
+  },
+  {
+   "tmdb": 155,
+   "has3D": false
+  },
+  {
+   "tmdb": 218,
+   "has3D": false
+  },
+  {
+   "tmdb": 238,
+   "has3D": false
+  },
+  {
+   "tmdb": 272,
+   "has3D": false
+  },
+  {
+   "tmdb": 274,
+   "has3D": false
+  },
+  {
+   "tmdb": 278,
+   "has3D": false
+  },
+  {
+   "tmdb": 280,
+   "has3D": false
+  },
+  {
+   "tmdb": 285,
+   "has3D": false
+  },
+  {
+   "tmdb": 329,
+   "has3D": true
+  },
+  {
+   "tmdb": 348,
+   "has3D": false
+  },
+  {
+   "tmdb": 393,
+   "has3D": false
+  },
+  {
+   "tmdb": 424,
+   "has3D": false
+  },
+  {
+   "tmdb": 425,
+   "has3D": false
+  },
+  {
+   "tmdb": 497,
+   "has3D": false
+  },
+  {
+   "tmdb": 500,
+   "has3D": false
+  },
+  {
+   "tmdb": 550,
+   "has3D": false
+  },
+  {
+   "tmdb": 557,
+   "has3D": false
+  },
+  {
+   "tmdb": 558,
+   "has3D": false
+  },
+  {
+   "tmdb": 559,
+   "has3D": false
+  },
+  {
+   "tmdb": 585,
+   "has3D": true
+  },
+  {
+   "tmdb": 597,
+   "has3D": true
+  },
+  {
+   "tmdb": 603,
+   "has3D": false
+  },
+  {
+   "tmdb": 607,
+   "has3D": false
+  },
+  {
+   "tmdb": 640,
+   "has3D": false
+  },
+  {
+   "tmdb": 671,
+   "has3D": false
+  },
+  {
+   "tmdb": 672,
+   "has3D": false
+  },
+  {
+   "tmdb": 673,
+   "has3D": false
+  },
+  {
+   "tmdb": 674,
+   "has3D": false
+  },
+  {
+   "tmdb": 675,
+   "has3D": false
+  },
+  {
+   "tmdb": 680,
+   "has3D": false
+  },
+  {
+   "tmdb": 694,
+   "has3D": false
+  },
+  {
+   "tmdb": 752,
+   "has3D": false
+  },
+  {
+   "tmdb": 767,
+   "has3D": false
+  },
+  {
+   "tmdb": 769,
+   "has3D": false
+  },
+  {
+   "tmdb": 807,
+   "has3D": false
+  },
+  {
+   "tmdb": 808,
+   "has3D": false
+  },
+  {
+   "tmdb": 857,
+   "has3D": false
+  },
+  {
+   "tmdb": 862,
+   "has3D": false
+  },
+  {
+   "tmdb": 863,
+   "has3D": false
+  },
+  {
+   "tmdb": 920,
+   "has3D": false
+  },
+  {
+   "tmdb": 1124,
+   "has3D": false
+  },
+  {
+   "tmdb": 1271,
+   "has3D": false
+  },
+  {
+   "tmdb": 1422,
+   "has3D": false
+  },
+  {
+   "tmdb": 1726,
+   "has3D": false
+  },
+  {
+   "tmdb": 1771,
+   "has3D": true
+  },
+  {
+   "tmdb": 1865,
+   "has3D": true
+  },
+  {
+   "tmdb": 1891,
+   "has3D": false
+  },
+  {
+   "tmdb": 1892,
+   "has3D": false
+  },
+  {
+   "tmdb": 1893,
+   "has3D": true
+  },
+  {
+   "tmdb": 1894,
+   "has3D": true
+  },
+  {
+   "tmdb": 1895,
+   "has3D": false
+  },
+  {
+   "tmdb": 1930,
+   "has3D": false
+  },
+  {
+   "tmdb": 2062,
+   "has3D": false
+  },
+  {
+   "tmdb": 6479,
+   "has3D": false
+  },
+  {
+   "tmdb": 8587,
+   "has3D": false
+  },
+  {
+   "tmdb": 8966,
+   "has3D": false
+  },
+  {
+   "tmdb": 9806,
+   "has3D": false
+  },
+  {
+   "tmdb": 10138,
+   "has3D": false
+  },
+  {
+   "tmdb": 10191,
+   "has3D": true
+  },
+  {
+   "tmdb": 10193,
+   "has3D": true
+  },
+  {
+   "tmdb": 10195,
+   "has3D": true
+  },
+  {
+   "tmdb": 10528,
+   "has3D": false
+  },
+  {
+   "tmdb": 10681,
+   "has3D": false
+  },
+  {
+   "tmdb": 11324,
+   "has3D": false
+  },
+  {
+   "tmdb": 12155,
+   "has3D": true
+  },
+  {
+   "tmdb": 12444,
+   "has3D": false
+  },
+  {
+   "tmdb": 12445,
+   "has3D": true
+  },
+  {
+   "tmdb": 14160,
+   "has3D": true
+  },
+  {
+   "tmdb": 16869,
+   "has3D": false
+  },
+  {
+   "tmdb": 18785,
+   "has3D": false
+  },
+  {
+   "tmdb": 19995,
+   "has3D": true
+  },
+  {
+   "tmdb": 20352,
+   "has3D": true
+  },
+  {
+   "tmdb": 24428,
+   "has3D": true
+  },
+  {
+   "tmdb": 27205,
+   "has3D": false
+  },
+  {
+   "tmdb": 37165,
+   "has3D": false
+  },
+  {
+   "tmdb": 37724,
+   "has3D": false
+  },
+  {
+   "tmdb": 44214,
+   "has3D": false
+  },
+  {
+   "tmdb": 49026,
+   "has3D": false
+  },
+  {
+   "tmdb": 49047,
+   "has3D": true
+  },
+  {
+   "tmdb": 49051,
+   "has3D": false
+  },
+  {
+   "tmdb": 49521,
+   "has3D": true
+  },
+  {
+   "tmdb": 57158,
+   "has3D": true
+  },
+  {
+   "tmdb": 68718,
+   "has3D": false
+  },
+  {
+   "tmdb": 68721,
+   "has3D": true
+  },
+  {
+   "tmdb": 70160,
+   "has3D": false
+  },
+  {
+   "tmdb": 72190,
+   "has3D": true
+  },
+  {
+   "tmdb": 75656,
+   "has3D": false
+  },
+  {
+   "tmdb": 76338,
+   "has3D": false
+  },
+  {
+   "tmdb": 76341,
+   "has3D": true
+  },
+  {
+   "tmdb": 76600,
+   "has3D": false
+  },
+  {
+   "tmdb": 77338,
+   "has3D": false
+  },
+  {
+   "tmdb": 99861,
+   "has3D": true
+  },
+  {
+   "tmdb": 100402,
+   "has3D": true
+  },
+  {
+   "tmdb": 101299,
+   "has3D": false
+  },
+  {
+   "tmdb": 102382,
+   "has3D": true
+  },
+  {
+   "tmdb": 102899,
+   "has3D": true
+  },
+  {
+   "tmdb": 106646,
+   "has3D": false
+  },
+  {
+   "tmdb": 109445,
+   "has3D": true
+  },
+  {
+   "tmdb": 118340,
+   "has3D": true
+  },
+  {
+   "tmdb": 120467,
+   "has3D": false
+  },
+  {
+   "tmdb": 122917,
+   "has3D": true
+  },
+  {
+   "tmdb": 127585,
+   "has3D": true
+  },
+  {
+   "tmdb": 131631,
+   "has3D": false
+  },
+  {
+   "tmdb": 135397,
+   "has3D": true
+  },
+  {
+   "tmdb": 137113,
+   "has3D": true
+  },
+  {
+   "tmdb": 140607,
+   "has3D": true
+  },
+  {
+   "tmdb": 150540,
+   "has3D": true
+  },
+  {
+   "tmdb": 152601,
+   "has3D": false
+  },
+  {
+   "tmdb": 157336,
+   "has3D": false
+  },
+  {
+   "tmdb": 177572,
+   "has3D": true
+  },
+  {
+   "tmdb": 181808,
+   "has3D": true
+  },
+  {
+   "tmdb": 198663,
+   "has3D": false
+  },
+  {
+   "tmdb": 205596,
+   "has3D": false
+  },
+  {
+   "tmdb": 207703,
+   "has3D": false
+  },
+  {
+   "tmdb": 209112,
+   "has3D": false
+  },
+  {
+   "tmdb": 210577,
+   "has3D": false
+  },
+  {
+   "tmdb": 240832,
+   "has3D": false
+  },
+  {
+   "tmdb": 244786,
+   "has3D": false
+  },
+  {
+   "tmdb": 245891,
+   "has3D": false
+  },
+  {
+   "tmdb": 259316,
+   "has3D": false
+  },
+  {
+   "tmdb": 263115,
+   "has3D": false
+  },
+  {
+   "tmdb": 264660,
+   "has3D": false
+  },
+  {
+   "tmdb": 269149,
+   "has3D": false
+  },
+  {
+   "tmdb": 271110,
+   "has3D": true
+  },
+  {
+   "tmdb": 273248,
+   "has3D": false
+  },
+  {
+   "tmdb": 274870,
+   "has3D": true
+  },
+  {
+   "tmdb": 281957,
+   "has3D": false
+  },
+  {
+   "tmdb": 283995,
+   "has3D": true
+  },
+  {
+   "tmdb": 284052,
+   "has3D": true
+  },
+  {
+   "tmdb": 284053,
+   "has3D": true
+  },
+  {
+   "tmdb": 284054,
+   "has3D": true
+  },
+  {
+   "tmdb": 286217,
+   "has3D": true
+  },
+  {
+   "tmdb": 293660,
+   "has3D": false
+  },
+  {
+   "tmdb": 297761,
+   "has3D": true
+  },
+  {
+   "tmdb": 297762,
+   "has3D": true
+  },
+  {
+   "tmdb": 297802,
+   "has3D": true
+  },
+  {
+   "tmdb": 299534,
+   "has3D": true
+  },
+  {
+   "tmdb": 299536,
+   "has3D": true
+  },
+  {
+   "tmdb": 299537,
+   "has3D": true
+  },
+  {
+   "tmdb": 313369,
+   "has3D": false
+  },
+  {
+   "tmdb": 315635,
+   "has3D": true
+  },
+  {
+   "tmdb": 321612,
+   "has3D": false
+  },
+  {
+   "tmdb": 324552,
+   "has3D": false
+  },
+  {
+   "tmdb": 324786,
+   "has3D": false
+  },
+  {
+   "tmdb": 324857,
+   "has3D": true
+  },
+  {
+   "tmdb": 329865,
+   "has3D": false
+  },
+  {
+   "tmdb": 330459,
+   "has3D": true
+  },
+  {
+   "tmdb": 333339,
+   "has3D": false
+  },
+  {
+   "tmdb": 335983,
+   "has3D": true
+  },
+  {
+   "tmdb": 335984,
+   "has3D": false
+  },
+  {
+   "tmdb": 339403,
+   "has3D": false
+  },
+  {
+   "tmdb": 346364,
+   "has3D": false
+  },
+  {
+   "tmdb": 353486,
+   "has3D": true
+  },
+  {
+   "tmdb": 354912,
+   "has3D": true
+  },
+  {
+   "tmdb": 363088,
+   "has3D": true
+  },
+  {
+   "tmdb": 374720,
+   "has3D": false
+  },
+  {
+   "tmdb": 381288,
+   "has3D": false
+  },
+  {
+   "tmdb": 383498,
+   "has3D": false
+  },
+  {
+   "tmdb": 419430,
+   "has3D": false
+  },
+  {
+   "tmdb": 424694,
+   "has3D": false
+  },
+  {
+   "tmdb": 429617,
+   "has3D": true
+  },
+  {
+   "tmdb": 438631,
+   "has3D": true
+  },
+  {
+   "tmdb": 447332,
+   "has3D": false
+  },
+  {
+   "tmdb": 466272,
+   "has3D": false
+  },
+  {
+   "tmdb": 475557,
+   "has3D": false
+  },
+  {
+   "tmdb": 496243,
+   "has3D": false
+  },
+  {
+   "tmdb": 546554,
+   "has3D": false
+  },
+  {
+   "tmdb": 634649,
+   "has3D": false
+  }
+ ]
+}
