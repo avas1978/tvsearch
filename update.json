@@ -1,6 +1,6 @@
 {
-  "versionCode": 220,
-  "versionName": "2.20",
+  "versionCode": 236,
+  "versionName": "2.36",
   "url": "https://avas1978.github.io/tvsearch/TVSearch.apk",
-  "notes": "Обновление 2.20"
+  "notes": "Обновление 2.36: сервер 3D, синхронизация списка и подборки 3D с GitHub Pages"
 }
