@@ -1,6 +1,6 @@
 {
- "version": 1796655906,
- "updated": "2026-12-07T15:05:06Z",
+ "version": 1796729774,
+ "updated": "2026-12-08T11:36:14Z",
  "films": [
   {
    "tmdb": 11,
@@ -820,6 +820,30 @@
   },
   {
    "tmdb": 1301248,
+   "has3D": false
+  },
+  {
+   "tmdb": 1339713,
+   "has3D": false
+  },
+  {
+   "tmdb": 1379537,
+   "has3D": false
+  },
+  {
+   "tmdb": 1381071,
+   "has3D": false
+  },
+  {
+   "tmdb": 1400837,
+   "has3D": false
+  },
+  {
+   "tmdb": 1400940,
+   "has3D": false
+  },
+  {
+   "tmdb": 1402181,
    "has3D": false
   }
  ]
