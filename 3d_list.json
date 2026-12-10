@@ -1,6 +1,6 @@
 {
- "version": 1796816805,
- "updated": "2026-12-09T11:46:45Z",
+ "version": 1796913515,
+ "updated": "2026-12-10T14:38:35Z",
  "films": [
   {
    "tmdb": 11,
@@ -36,6 +36,10 @@
   },
   {
    "tmdb": 78,
+   "has3D": false
+  },
+  {
+   "tmdb": 85,
    "has3D": false
   },
   {
@@ -75,11 +79,27 @@
    "has3D": false
   },
   {
+   "tmdb": 162,
+   "has3D": false
+  },
+  {
+   "tmdb": 165,
+   "has3D": false
+  },
+  {
+   "tmdb": 185,
+   "has3D": false
+  },
+  {
    "tmdb": 218,
    "has3D": false
   },
   {
    "tmdb": 238,
+   "has3D": false
+  },
+  {
+   "tmdb": 240,
    "has3D": false
   },
   {
@@ -111,6 +131,10 @@
    "has3D": false
   },
   {
+   "tmdb": 350,
+   "has3D": false
+  },
+  {
    "tmdb": 393,
    "has3D": false
   },
@@ -120,6 +144,10 @@
   },
   {
    "tmdb": 425,
+   "has3D": false
+  },
+  {
+   "tmdb": 489,
    "has3D": false
   },
   {
@@ -160,6 +188,10 @@
   },
   {
    "tmdb": 607,
+   "has3D": false
+  },
+  {
+   "tmdb": 637,
    "has3D": false
   },
   {
@@ -207,6 +239,10 @@
    "has3D": false
   },
   {
+   "tmdb": 771,
+   "has3D": false
+  },
+  {
    "tmdb": 807,
    "has3D": false
   },
@@ -240,6 +276,10 @@
   },
   {
    "tmdb": 1422,
+   "has3D": false
+  },
+  {
+   "tmdb": 1581,
    "has3D": false
   },
   {
@@ -280,6 +320,10 @@
   },
   {
    "tmdb": 2062,
+   "has3D": false
+  },
+  {
+   "tmdb": 4922,
    "has3D": false
   },
   {
@@ -399,6 +443,14 @@
    "has3D": true
   },
   {
+   "tmdb": 62177,
+   "has3D": true
+  },
+  {
+   "tmdb": 64690,
+   "has3D": false
+  },
+  {
    "tmdb": 68718,
    "has3D": false
   },
@@ -433,6 +485,10 @@
   {
    "tmdb": 77338,
    "has3D": false
+  },
+  {
+   "tmdb": 87827,
+   "has3D": true
   },
   {
    "tmdb": 99861,
@@ -547,6 +603,10 @@
    "has3D": false
   },
   {
+   "tmdb": 246655,
+   "has3D": true
+  },
+  {
    "tmdb": 259316,
    "has3D": false
   },
@@ -572,6 +632,10 @@
   },
   {
    "tmdb": 274870,
+   "has3D": true
+  },
+  {
+   "tmdb": 277834,
    "has3D": true
   },
   {
@@ -735,6 +799,10 @@
    "has3D": false
   },
   {
+   "tmdb": 530915,
+   "has3D": false
+  },
+  {
    "tmdb": 546554,
    "has3D": false
   },
@@ -748,6 +816,10 @@
   },
   {
    "tmdb": 693134,
+   "has3D": false
+  },
+  {
+   "tmdb": 755898,
    "has3D": false
   },
   {
@@ -780,6 +852,10 @@
   },
   {
    "tmdb": 1137888,
+   "has3D": false
+  },
+  {
+   "tmdb": 1153576,
    "has3D": false
   },
   {
@@ -827,6 +903,10 @@
    "has3D": false
   },
   {
+   "tmdb": 1368337,
+   "has3D": false
+  },
+  {
    "tmdb": 1379537,
    "has3D": false
   },
@@ -851,11 +931,19 @@
    "has3D": false
   },
   {
+   "tmdb": 1423191,
+   "has3D": false
+  },
+  {
    "tmdb": 1457866,
    "has3D": false
   },
   {
    "tmdb": 1480665,
+   "has3D": false
+  },
+  {
+   "tmdb": 1481600,
    "has3D": false
   },
   {
@@ -868,6 +956,22 @@
   },
   {
    "tmdb": 1584720,
+   "has3D": false
+  },
+  {
+   "tmdb": 1588626,
+   "has3D": false
+  },
+  {
+   "tmdb": 1595124,
+   "has3D": false
+  },
+  {
+   "tmdb": 1741617,
+   "has3D": false
+  },
+  {
+   "tmdb": 1765072,
    "has3D": false
   }
  ]
